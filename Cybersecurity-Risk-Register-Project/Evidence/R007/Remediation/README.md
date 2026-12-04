@@ -1,13 +1,19 @@
 R007 – Backup and Recovery Failures: Remediation Verification
 
-This folder is reserved for evidence used to verify remediation of the identified backup and recovery risk.
+Purpose
+
+This folder is reserved for evidence intended to verify that corrective actions addressing backup and recovery weaknesses have been implemented.
 
 Planned Evidence
-- EV038 – Updated backup policy and configuration.
-- EV039 – Backup restoration test results.
-- EV040 – Disaster recovery exercise report.
 
-Purpose
-To verify that backup controls have been improved, restoration procedures work as expected, and disaster recovery exercises demonstrate the organisation's ability to recover critical systems and data within defined RTO and RPO targets.
+- EV038 – Updated Backup Policy and Configuration: Documentation and configuration evidence intended to demonstrate that backup schedules, retention requirements, protection measures, and recovery procedures have been improved.
+- EV039 – Backup Restoration Test Results: Test records intended to confirm that backed-up data can be successfully restored, its integrity verified and recovery results assessed against defined RTO and RPO targets.
+- EV040 – Disaster Recovery Exercise Report: Exercise records intended to demonstrate that disaster recovery procedures, assigned responsibilities and recovery arrangements have been tested and evaluated.
 
-No actual organisational evidence is included. This is a simulated portfolio project.
+Remediation Objective
+
+To verify that backup controls have been strengthened, restoration procedures operate as expected, and disaster recovery exercises demonstrate the organisation's ability to recover critical systems and data within approved RTO and RPO targets.
+
+Evidence Status
+
+No actual organisational evidence has been collected or included. All evidence listed is planned for a simulated GRC portfolio project.
