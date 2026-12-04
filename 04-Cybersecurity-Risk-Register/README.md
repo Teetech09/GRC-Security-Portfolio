@@ -4,7 +4,7 @@ Project Overview
 
 This project demonstrates a simulated cybersecurity risk assessment and risk management exercise for **NorthBridge Financial Services Ltd.**, a fictional Canadian financial services organisation.
 
-The objective is to identify cybersecurity risks, assess their likelihood and potential business impact, document simulated control observations, determine provisional residual risk ratings, and recommend appropriate risk treatment activities.
+The objective is to identify cybersecurity risks, assess their likelihood and potential business impact, document assumed control context and potential control gaps, determine provisional residual risk ratings, and recommend appropriate risk treatment activities.
 
 The project applies practical Governance, Risk and Compliance (GRC) principles and references recognised cybersecurity frameworks to demonstrate a structured approach to cybersecurity risk management.
 
@@ -23,7 +23,7 @@ Project Objectives
 
 - Identify and document organisational cybersecurity risks.
 - Assess inherent risk using likelihood and impact ratings.
-- Document simulated security control observations and potential control gaps.
+- Document assumed security control context and potential control gaps.
 - Determine provisional residual risk ratings.
 - Recommend appropriate risk treatment strategies.
 - Develop a structured risk treatment and remediation plan.
@@ -34,43 +34,42 @@ Assessment Methodology
 
 A qualitative risk assessment methodology was used.
 
-Risk Score = Likelihood × Impact
+**Risk Score = Likelihood × Impact**
 
 Both likelihood and impact are assessed using a five-point scale, producing a possible risk score between 1 and 25.
 
 Risk levels are classified using the following project-specific thresholds:
 
-| Risk Score | Risk Rating |
+| Risk Score | Risk Rating|
 |---|---|
 | 1–4 | Low |
 | 5–9 | Medium |
 | 10–16 | High |
 | 17–25 | Critical |
 
-Residual risk scores are currently provisional. They remain equal to inherent risk scores because control effectiveness has not yet been independently verified through evidence collection and control testing.
+Residual risk scores are currently provisional. They remain equal to inherent risk scores because control effectiveness has not been independently verified through evidence collection and control testing. No risk reduction has therefore been assumed.
 
 Further details are provided in the risk scoring methodology and risk assessment report.
 
 Framework References
 
-The assessment uses selected references from:
+The project references the following cybersecurity frameworks and standards:
 
-- NIST Cybersecurity Framework (CSF) 2.0
-- ISO/IEC 27001:2022 Annex A
-- CIS Critical Security Controls v8.1
+- **NIST Cybersecurity Framework (CSF) 2.0**
+- **ISO/IEC 27001:2022 Annex A**
+- **CIS Critical Security Controls v8.1** as a supplementary reference.
 
-Framework references are indicative and do not represent a formal certification, compliance assessment or independent audit.
+The detailed risk-to-control mapping in this project covers NIST CSF 2.0 and ISO/IEC 27001:2022 Annex A. The inclusion of framework references does not demonstrate implementation, certification, compliance or independent audit verification.
 
 Key Project Deliverables
 
 1. Cybersecurity risk register.
 2. Risk scoring methodology.
 3. Risk treatment and remediation plan.
-4. NIST, ISO 27001 and CIS framework references.
-5. Risk assessment report.
-6. Executive summary.
-7. Evidence register.
-8. Structured evidence folders for planned validation and remediation activities.
+4. NIST CSF 2.0 and ISO/IEC 27001:2022 control mapping.
+5. Risk assessment report, including an executive summary.
+6. Evidence register.
+7. Structured evidence folders documenting planned validation and remediation activities.
 
 Key Risk Areas
 
@@ -87,17 +86,46 @@ The simulated assessment considers eight key cybersecurity risk areas:
 
 Project Structure
 
-- `risk-register/` – Risk register, scoring methodology, treatment plan and evidence register.
-- `reports/` – Risk assessment report and related reporting documents.
-- `Evidence/` – Organised folders for planned risk validation and remediation evidence.
+```text
+Cybersecurity-Risk-Register-Project/
+│
+├── Evidence/
+│   ├── R001/
+│   ├── R002/
+│   ├── R003/
+│   ├── R004/
+│   ├── R005/
+│   ├── R006/
+│   ├── R007/
+│   └── R008/
+│
+├── Framework-Mapping/
+│   └── NIST_ISO_Mapping.md
+│
+├── Reports/
+│   └── Risk-Assessment-Report.md
+│
+├── Risk-Register/
+│   ├── Risk_Register.csv
+│   ├── Risk_Scoring_Methodology.md
+│   └── Risk_Treatment_Plan.csv
+│
+├── Evidence_Register.csv
+│
+└── README.md
+```
+
+Note: The structure above reflects the current top-level GitHub folders and the project files. Evidence subfolders are organised by risk ID and validation/remediation activity.
 
 Important Disclaimer
 
-This is a fictional learning and professional portfolio project. The organisation, assessment results, risk scores, control observations and remediation recommendations are simulated.
+This is a fictional learning and professional portfolio project. The organisation, assessment results, risk scores, assumed control context and remediation recommendations are simulated.
 
 No real organisation, customer information or production environment was assessed.
 
 The evidence register and evidence folders document planned evidence requirements. They should not be interpreted as proof that controls were tested, remediation activities were completed, or security improvements were independently verified.
+
+Residual risk ratings are provisional and have not been reduced based on unverified control assumptions.
 
 The project is intended to demonstrate practical understanding of cybersecurity risk assessment, risk treatment planning, GRC documentation, framework mapping, and security control assessment principles.
 
@@ -106,11 +134,12 @@ Skills Demonstrated
 - Cybersecurity Risk Assessment
 - Risk Register Development
 - Inherent and Residual Risk Analysis
+- Risk Scoring and Evaluation
 - Risk Treatment Planning
-- Security Control Assessment
+- Security Control Assessment Principles
 - Cloud Security Risk Management
 - Identity and Access Management
 - Third-Party Risk Management
-- NIST CSF, ISO 27001 and CIS Controls Mapping
-- Evidence Management
+- NIST CSF 2.0 and ISO/IEC 27001:2022 Control Mapping
+- Evidence Register Development and Evidence Management
 - GRC Documentation and Reporting
