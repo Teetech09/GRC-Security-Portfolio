@@ -203,10 +203,11 @@ The effectiveness of existing endpoint protection, backup restoration and incide
 Recommendation:
 
 - Strengthen endpoint protection and malware detection capabilities.
-- Maintain regular and secure backups of critical business data.
-- Conduct periodic backup restoration tests.
+- Protect critical backups against ransomware, including appropriate access restrictions and safeguards against unauthorised modification or deletion.
 - Establish and maintain a documented ransomware incident response procedure.
-- Conduct incident response tabletop exercises to evaluate organisational preparedness.
+- Conduct ransomware response and recovery exercises.
+- Document lessons learned and track identified improvement actions.
+
 
 
 
@@ -278,15 +279,24 @@ Recommendation:
 
 The following actions are recommended based on the simulated risk ratings.
 
-Priority	Risk ID	Recommended Action	Target Timeline
-1	R001	Strengthen employee offboarding and access deactivation	30 days
-2	R002	Improve phishing awareness and simulation exercises	45 days
-3	R008	Establish vulnerability remediation deadlines and tracking	30 days
-4	R003	Enforce AWS S3 access restrictions and review permissions	14 days
-5	R004	Improve ransomware preparedness and incident response testing	60 days
-6	R006	Conduct third-party security assessments	45 days
-7	R007	Perform backup restoration and recovery testing	30 days
-8	R005	Improve security monitoring and alert review procedures	30 days
+
+## 8. Recommended Risk Treatment Priorities
+
+The following actions are recommended based on the simulated risk ratings and assessment priorities.
+
+| Priority | Risk ID | Recommended Action | Target Timeline |
+|---|---|---|---|
+| 1 | R001 | Strengthen employee offboarding and access deactivation | 30 days |
+| 2 | R002 | Improve phishing awareness and simulation exercises | 45 days |
+| 3 | R008 | Establish vulnerability remediation deadlines and tracking | 30 days |
+| 4 | R003 | Enforce AWS S3 access restrictions and review permissions | 14 days |
+| 5 | R004 | Improve ransomware preparedness and incident response testing | 60 days |
+| 6 | R006 | Conduct third-party security assessments | 45 days |
+| 7 | R007 | Perform backup restoration and recovery testing | 30 days |
+| 8 | R005 | Improve security monitoring and alert review procedures | 30 days |
+
+The proposed actions and assigned responsibilities are documented in the accompanying `risk_treatment_plan.csv`.
+
 
 The proposed actions are documented in the accompanying `risk_treatment_plan.csv`.
 
@@ -311,12 +321,22 @@ This assessment is based entirely on a simulated organisational scenario.
 
 The following limitations apply:
 
+
+## 10. Limitations and Assumptions
+
+Residual risk scores remain provisional because the effectiveness of existing security controls has not been independently verified. The assessment does not assume that documented or assumed controls are fully implemented or operating effectively.
+
+A further assessment should be conducted after relevant evidence has been collected and control effectiveness has been evaluated. Residual risk ratings should then be updated to reflect the actual effectiveness of the controls and any remaining exposure.
+
+The following limitations apply:
+
 - NorthBridge Financial Services Ltd. is fictional.
 - No actual organisational systems were accessed.
 - No interviews or technical control tests were conducted.
 - Existing controls are scenario assumptions rather than independently verified controls.
 - Risk scores are illustrative and should not be interpreted as measured organisational exposure.
 - Regulatory applicability and specific compliance obligations would require further assessment.
+
 
 Residual risk scores remain provisional because the effectiveness of existing security controls has not been independently verified. The assessment does not assume that documented or assumed controls are fully implemented or operating effectively.
 
