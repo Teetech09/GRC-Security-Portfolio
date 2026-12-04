@@ -26,6 +26,7 @@ Each risk receives:
 | 3 | Possible | The event may occur under certain circumstances. |
 | 4 | Likely | The event is expected to occur in many circumstances. |
 | 5 | Almost Certain | The event is expected to occur frequently or is already recurring. |
+Likelihood ratings in this project represent qualitative assessment judgements based on the simulated organisational environment, identified vulnerabilities and potential threat scenarios. They are not derived from actual incident statistics or verified operational data.
 
 4. Impact Rating
 
@@ -65,7 +66,7 @@ Residual risk is the level of risk remaining after considering existing security
 Residual risk must be assessed based on the actual design and effectiveness of existing controls.
 
 Proposed remediation actions must not automatically reduce a residual risk score. A reduction should only be recorded when there is sufficient evidence that the relevant controls have been implemented and are operating effectively.
-
+For this project, provisional residual risk scores remain equal to the inherent risk scores because existing control effectiveness has not been independently verified through evidence collection or control testing. These ratings will require reassessment when sufficient evidence becomes available.
 8. Risk Treatment Options
 
 The project recognises four common risk treatment strategies:
@@ -90,7 +91,9 @@ The assessment considers:
 - Regulatory and contractual obligations.
 - Potential reputational damage.
 - Effectiveness of proposed risk treatments.
+- Changes in the threat environment, business operations, asset criticality, or verified control effectiveness.
 
+This demonstrates that risk assessment is an ongoing activity rather than a one-time exercise.
 10. Methodology Disclaimer
 
 This methodology was developed for a simulated cybersecurity GRC portfolio project.
