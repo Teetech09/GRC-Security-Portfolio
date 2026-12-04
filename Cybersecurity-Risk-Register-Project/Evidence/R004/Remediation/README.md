@@ -1,13 +1,19 @@
 R004 – Ransomware Attacks: Remediation Verification
 
-This folder is reserved for evidence used to verify remediation of the identified ransomware risk.
+Purpose
+
+This folder is reserved for evidence intended to verify that corrective actions addressing the organisation's ransomware exposure have been implemented.
 
 Planned Evidence
-- EV020 – Updated endpoint protection configuration.
-- EV021 – Backup restoration test results.
-- EV022 – Ransomware incident response procedure and tabletop exercise results.
 
-Purpose
-To verify that endpoint protection has been strengthened, backups can be restored successfully, and the organisation is prepared to respond to ransomware incidents.
+- EV020 – Updated Endpoint Protection Configuration:** Configuration evidence intended to demonstrate that endpoint security measures have been strengthened and relevant devices are adequately protected.
+- EV021 – Backup Restoration Test Results:** Test records intended to confirm that protected backup copies can be successfully restored and that recovered data is usable.
+- EV022 – Ransomware Incident Response Procedure and Tabletop Exercise Results:** Evidence intended to demonstrate that ransomware response procedures have been documented, reviewed and exercised through a simulated incident scenario.
 
-No actual organisational evidence is included. This is a simulated portfolio project.
+Remediation Objective
+
+To verify that endpoint protection has been strengthened, backup recovery capabilities have been tested, and the organisation is better prepared to respond to and recover from ransomware incidents.
+
+Evidence Status
+
+No actual organisational evidence has been collected or included. All evidence listed is planned for a simulated GRC portfolio project.
